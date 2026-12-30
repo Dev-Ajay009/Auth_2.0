@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Securely
 
 Securely is a full-stack authentication app built with React, Express, and MongoDB. It demonstrates a layered Express API and an MVVM-style React client, with cookie-based sessions and automatic access-token refresh.
@@ -125,8 +124,10 @@ The client sends cookies automatically. Access and refresh tokens are not stored
 - Login and registration share a limit of 20 requests per 15-minute window.
 - The user-directory endpoint is available to any authenticated account and returns email addresses. Add authorization roles before exposing it in a multi-user production application.
 
-Never commit `server/.env` or share its contents. Keep the two secrets distinct and replace the example values before deployment.
-=======
+# Never commit `server/.env` or share its contents. Keep the two secrets distinct and replace the example values before deployment.
+
 # Auth_2.0
+
 Auth_2.0
->>>>>>> 4f0b96e498aca1f073000f1e4d9e02767c82ee07
+
+> > > > > > > 4f0b96e498aca1f073000f1e4d9e02767c82ee07
