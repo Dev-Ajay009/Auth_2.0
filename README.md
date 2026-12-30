@@ -127,7 +127,3 @@ The client sends cookies automatically. Access and refresh tokens are not stored
 # Never commit `server/.env` or share its contents. Keep the two secrets distinct and replace the example values before deployment.
 
 # Auth_2.0
-
-Auth_2.0
-
-> > > > > > > 4f0b96e498aca1f073000f1e4d9e02767c82ee07
